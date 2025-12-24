@@ -1,0 +1,16 @@
+export const colors = {
+  primary: "#0a7ea4",
+  primaryLight: "#a0d2e0",
+  background: "#f5f5f5",
+  card: "#fff",
+  text: "#333",
+  textSecondary: "#666",
+  textMuted: "#999",
+  border: "#e0e0e0",
+  error: "#dc2626",
+  errorLight: "#fee2e2",
+  success: "#16a34a",
+  successLight: "#dcfce7",
+  warning: "#d97706",
+  warningLight: "#fef3c7",
+};
